@@ -1,16 +1,48 @@
 ## Hi there 👋
 
-<!--
-**Wojakczek10/Wojakczek10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ⚡ Building Worlds & Scaling Multiplayer Experiences
 
-Here are some ideas to get you started:
+Hey there! 👋 I build and maintain high-performance Minecraft networks, custom server plugins, and modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 [semimc.pl](https://semimc.pl) &nbsp;•&nbsp; 🌍 [chunkcore.com](https://chunkcore.com) &nbsp;•&nbsp; 💬 [Discord](https://dc.semimc.pl)
+
+---
+
+### 🚀 What I'm Working On
+
+- 🏝️ **[SemiMC.pl](https://semimc.pl)** — Leading Polish **OneBlock & Survival** Minecraft network. Custom economy, progressive island leveling, and regular community events.
+- 📦 **[ChunkCore.com](https://chunkcore.com)** — Unique chunk-survival game mode & modification. Players spawn trapped inside a single 16×16 chunk, earning *Hearts of the Chunk* to expand their territory.
+- ⚙️ **Infrastructure & Core** — Proprietary Paper/Purpur plugins, Redis synchronization across instances, and secure web integrations.
+
+---
+
+### 📊 Most Used Languages
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TUTAJ_TWOJ_LOGIN&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</p>
+
+---
+
+### 🛠️ Tech Stack
+
+#### Languages & Architecture
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,kotlin,ts,js,python,mysql" />
+  </a>
+</p>
+
+#### Platforms & DevOps
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=docker,linux,redis,githubactions,git,gradle,maven" />
+  </a>
+</p>
+
+#### Web & Cloud
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bun,nodejs,cloudflare" />
+  </a>
+</p>
